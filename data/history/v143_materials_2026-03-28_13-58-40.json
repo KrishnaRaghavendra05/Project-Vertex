@@ -2,9 +2,9 @@
     {
         "alpha": 1.0,
         "base_color": [
-            0.8,
-            0.8,
-            0.8
+            0.800023,
+            0.111259,
+            0.235066
         ],
         "emission": {
             "color": [
@@ -15,7 +15,7 @@
             "strength": 0.0
         },
         "ior": 1.5,
-        "material_name": "Material",
+        "material_name": "Material.001",
         "metallic": 0.0,
         "roughness": 0.5,
         "specular": 0.5,

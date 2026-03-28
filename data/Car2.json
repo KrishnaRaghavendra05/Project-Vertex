@@ -5,8 +5,8 @@
             -6.925791,
             4.958309
         ],
-        "modified_at": "2026-03-28T10:25:48",
-        "modified_by": "KSanyam",
+        "modified_at": "2026-03-28T13:58:44",
+        "modified_by": "unknown",
         "name": "Camera",
         "rot": [
             1.109319,
@@ -21,13 +21,13 @@
     },
     {
         "loc": [
-            5.0,
+            0.0,
             0.0,
             0.0
         ],
-        "modified_at": "2026-03-28T12:50:52",
+        "modified_at": "2026-03-28T13:58:44",
         "modified_by": "unknown",
-        "name": "Cube",
+        "name": "Cylinder",
         "rot": [
             0.0,
             0.0,
@@ -45,8 +45,8 @@
             1.005454,
             5.903862
         ],
-        "modified_at": "2026-03-28T10:25:48",
-        "modified_by": "KSanyam",
+        "modified_at": "2026-03-28T13:58:44",
+        "modified_by": "unknown",
         "name": "Light",
         "rot": [
             0.650328,
