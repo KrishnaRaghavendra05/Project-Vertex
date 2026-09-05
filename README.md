@@ -1,3 +1,4 @@
+"HACKATHON 1st PLACE WINNING PROJECT"
 🏔️ Project Vertex: Spatial Versioning Protocol for 3D Environments
 
 Project Vertex is a Git-integrated middleware designed to bridge the gap between destructive 3D asset management and modern, non-linear version control systems (VCS). By deconstructing monolithic .blend files into versionable text-based metadata, Vertex brings the power of CI/CD to 3D production pipelines.
